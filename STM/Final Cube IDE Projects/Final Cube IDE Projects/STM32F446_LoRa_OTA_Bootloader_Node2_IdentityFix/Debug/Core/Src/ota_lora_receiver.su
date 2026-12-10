@@ -1,0 +1,14 @@
+../Core/Src/ota_lora_receiver.c:24:17:OTA_ReadU16LE	16	static
+../Core/Src/ota_lora_receiver.c:29:17:OTA_ReadU32LE	16	static
+../Core/Src/ota_lora_receiver.c:37:13:OTA_WriteU16LE	16	static
+../Core/Src/ota_lora_receiver.c:43:13:OTA_WriteU32LE	16	static
+../Core/Src/ota_lora_receiver.c:51:17:OTA_CRC16	32	static
+../Core/Src/ota_lora_receiver.c:74:17:OTA_CRC32Update	32	static
+../Core/Src/ota_lora_receiver.c:95:16:OTA_SendAck	56	static
+../Core/Src/ota_lora_receiver.c:133:13:OTA_EraseApplicationFlash	40	static
+../Core/Src/ota_lora_receiver.c:161:13:OTA_ProgramFlashChunk	64	static
+../Core/Src/ota_lora_receiver.c:210:16:OTA_HandleStart	48	static
+../Core/Src/ota_lora_receiver.c:276:16:OTA_HandleData	40	static
+../Core/Src/ota_lora_receiver.c:350:16:OTA_HandleEnd	80	static
+../Core/Src/ota_lora_receiver.c:451:6:OTA_LORA_InitContext	16	static
+../Core/Src/ota_lora_receiver.c:467:9:OTA_LORA_ProcessPacket	56	static

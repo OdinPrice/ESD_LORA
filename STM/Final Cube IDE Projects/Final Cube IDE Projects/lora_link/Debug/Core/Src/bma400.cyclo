@@ -1,0 +1,5 @@
+../Core/Src/bma400.c:14:19:BMA400_ReadReg	7
+../Core/Src/bma400.c:67:19:BMA400_WriteReg	4
+../Core/Src/bma400.c:105:16:BMA400_ConvertRaw	2
+../Core/Src/bma400.c:130:19:BMA400_Init	13
+../Core/Src/bma400.c:247:19:BMA400_ReadAcceleration	7

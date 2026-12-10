@@ -1,0 +1,2 @@
+../Core/Src/bootloader_jump.c:15:13:Bootloader_ExecuteApplication	1
+../Core/Src/bootloader_jump.c:29:6:Bootloader_JumpToApplication	2

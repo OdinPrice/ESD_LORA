@@ -1,0 +1,15 @@
+../Drivers/CMSIS/Include/core_cm4.h:1938:34:__NVIC_SystemReset	1
+../Core/Src/main.c:276:16:Bootloader_ReadNodeIdentity	6
+../Core/Src/main.c:309:5:main	28
+../Core/Src/main.c:717:6:SystemClock_Config	3
+../Core/Src/main.c:787:13:MX_I2C1_Init	2
+../Core/Src/main.c:819:13:MX_SPI1_Init	2
+../Core/Src/main.c:855:13:MX_SPI2_Init	2
+../Core/Src/main.c:893:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:923:13:MX_GPIO_Init	1
+../Core/Src/main.c:1007:9:SX1278_ReadRegister	1
+../Core/Src/main.c:1031:5:__io_putchar	1
+../Core/Src/main.c:1045:6:HAL_GPIO_EXTI_Callback	2
+../Core/Src/main.c:1057:6:HAL_UART_RxCpltCallback	9
+../Core/Src/main.c:1115:13:OTA_RequestBootloaderAndReset	0
+../Core/Src/main.c:1149:6:Error_Handler	1

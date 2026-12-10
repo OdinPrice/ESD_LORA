@@ -1,0 +1,2 @@
+../Core/Src/bootloader_jump.c:15:13:Bootloader_ExecuteApplication	0	static,ignoring_inline_asm
+../Core/Src/bootloader_jump.c:29:6:Bootloader_JumpToApplication	24	static,ignoring_inline_asm

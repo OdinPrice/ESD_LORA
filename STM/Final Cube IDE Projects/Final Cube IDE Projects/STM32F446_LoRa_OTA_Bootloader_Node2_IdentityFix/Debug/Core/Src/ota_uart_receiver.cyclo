@@ -1,0 +1,14 @@
+../Core/Src/ota_uart_receiver.c:25:17:OTA_ReadU16LE	1
+../Core/Src/ota_uart_receiver.c:30:17:OTA_ReadU32LE	1
+../Core/Src/ota_uart_receiver.c:38:13:OTA_WriteU16LE	1
+../Core/Src/ota_uart_receiver.c:44:13:OTA_WriteU32LE	1
+../Core/Src/ota_uart_receiver.c:52:17:OTA_CRC16	4
+../Core/Src/ota_uart_receiver.c:75:17:OTA_CRC32Update	4
+../Core/Src/ota_uart_receiver.c:96:26:OTA_SendAck	1
+../Core/Src/ota_uart_receiver.c:120:13:OTA_EraseApplicationFlash	4
+../Core/Src/ota_uart_receiver.c:148:13:OTA_ProgramFlashChunk	10
+../Core/Src/ota_uart_receiver.c:197:26:OTA_HandleStart	15
+../Core/Src/ota_uart_receiver.c:256:26:OTA_HandleData	15
+../Core/Src/ota_uart_receiver.c:330:26:OTA_HandleEnd	17
+../Core/Src/ota_uart_receiver.c:430:6:OTA_UART_InitContext	2
+../Core/Src/ota_uart_receiver.c:438:19:OTA_UART_ProcessOne	14
